@@ -3966,38 +3966,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "papyrus-daemon"
-version = "0.1.0"
-
-[[package]]
-name = "papyrus-desktop"
-version = "0.1.0"
-dependencies = [
- "gpui",
- "gpui-component",
-]
-
-[[package]]
-name = "papyrus-host"
-version = "0.1.0"
-
-[[package]]
-name = "papyrus-plugin-host"
-version = "0.1.0"
-
-[[package]]
-name = "papyrus-protocol"
-version = "0.1.0"
-
-[[package]]
-name = "papyrus-runtime"
-version = "0.1.0"
-
-[[package]]
-name = "papyrus-scribe"
-version = "0.1.0"
-
-[[package]]
 name = "parking"
 version = "2.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -5389,6 +5357,38 @@ name = "slab"
 version = "0.4.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0c790de23124f9ab44544d7ac05d60440adc586479ce501c1d6d7da3cd8c9cf5"
+
+[[package]]
+name = "slate-daemon"
+version = "0.1.0"
+
+[[package]]
+name = "slate-desktop"
+version = "0.1.0"
+dependencies = [
+ "gpui",
+ "gpui-component",
+]
+
+[[package]]
+name = "slate-host"
+version = "0.1.0"
+
+[[package]]
+name = "slate-plugin-host"
+version = "0.1.0"
+
+[[package]]
+name = "slate-protocol"
+version = "0.1.0"
+
+[[package]]
+name = "slate-runtime"
+version = "0.1.0"
+
+[[package]]
+name = "slate-scribe"
+version = "0.1.0"
 
 [[package]]
 name = "slotmap"

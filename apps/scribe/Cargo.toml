@@ -1,10 +1,10 @@
 [package]
-name = "papyrus-scribe"
+name = "slate-scribe"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
 repository.workspace = true
-description = "Scribe: Papyrus's own coding agent, driven by the Daemon as a Runtime."
+description = "Scribe: Slate's own coding agent, driven by the Daemon as a Runtime."
 
 [[bin]]
 name = "scribe"

@@ -1,9 +1,9 @@
 {
-  "name": "@papyrus/plugin-sdk",
+  "name": "@slate/plugin-sdk",
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Toolchain for authoring Papyrus Plugins in TypeScript and compiling them to WASM.",
+  "description": "Toolchain for authoring Slate Plugins in TypeScript and compiling them to WASM.",
   "main": "src/index.ts",
   "scripts": {
     "build": "echo 'stub: wit-bindgen/wasm-pack wiring comes later'",

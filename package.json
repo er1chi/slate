@@ -1,5 +1,5 @@
 {
-  "name": "papyrus",
+  "name": "slate",
   "private": true,
   "scripts": {
     "build": "turbo run build",

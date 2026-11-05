@@ -1,6 +1,6 @@
-# papyrus-marketing
+# slate-marketing
 
-Marketing site for Papyrus. TypeScript, built with Vite.
+Marketing site for Slate. TypeScript, built with Vite.
 
 Status: placeholder. One static page, no content yet.
 
@@ -9,7 +9,7 @@ Status: placeholder. One static page, no content yet.
 turbo runs them; pnpm works directly too.
 
 ```
-pnpm turbo run dev --filter=papyrus-marketing        # dev server
-pnpm turbo run build --filter=papyrus-marketing      # production build to dist/
-pnpm turbo run typecheck --filter=papyrus-marketing
+pnpm turbo run dev --filter=slate-marketing        # dev server
+pnpm turbo run build --filter=slate-marketing      # production build to dist/
+pnpm turbo run typecheck --filter=slate-marketing
 ```

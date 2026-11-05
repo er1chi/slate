@@ -1,4 +1,4 @@
-# papyrus-mobile
+# slate-mobile
 
 Native mobile Client. Not implemented. This project reserves the slot.
 

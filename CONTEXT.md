@@ -1,6 +1,6 @@
-# Papyrus
+# Slate
 
-Papyrus is an Agent Development Environment for Pi and OpenCode. A Client talks to a Daemon on a Host so local and remote work feel like the same thing.
+Slate is an Agent Development Environment for Pi and OpenCode. A Client talks to a Daemon on a Host so local and remote work feel like the same thing.
 
 ## Language
 
@@ -25,15 +25,15 @@ A future product backend for accounts, billing, and Plugin discovery. Not on a H
 _Avoid_: server, api, backend, cloud
 
 **Runtime**:
-An agent backend Papyrus can drive. The first Runtimes are Pi, OpenCode, and Scribe.
+An agent backend Slate can drive. The first Runtimes are Pi, OpenCode, and Scribe.
 _Avoid_: agent, model, backend, harness
 
 **Scribe**:
-Papyrus's own coding agent. A Runtime like Pi and OpenCode: its own process on the Host, spawned and driven by the Daemon.
+Slate's own coding agent. A Runtime like Pi and OpenCode: its own process on the Host, spawned and driven by the Daemon.
 _Avoid_: agent, assistant, bot
 
 **Plugin**:
-A Papyrus-owned WASM extension. Distinct from plugins that belong to a Runtime.
+A Slate-owned WASM extension. Distinct from plugins that belong to a Runtime.
 _Avoid_: extension, addon
 
 **Host Plugin**:

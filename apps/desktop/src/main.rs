@@ -7,11 +7,11 @@ use gpui_component::{
     input::{Input, InputState},
 };
 
-struct Papyrus {
+struct Slate {
     input: Entity<InputState>,
 }
 
-impl Render for Papyrus {
+impl Render for Slate {
     fn render(&mut self, _: &mut Window, cx: &mut Context<Self>) -> impl IntoElement {
         div()
             .size_full()
@@ -23,7 +23,7 @@ impl Render for Papyrus {
             .p_6()
             .bg(cx.theme().background)
             .text_color(cx.theme().foreground)
-            .child(div().text_3xl().child("Papyrus"))
+            .child(div().text_3xl().child("Slate"))
             .child(
                 div()
                     .w_full()
@@ -48,7 +48,7 @@ fn main() {
             WindowOptions {
                 window_bounds: Some(WindowBounds::Windowed(bounds)),
                 titlebar: Some(TitlebarOptions {
-                    title: Some("Papyrus".into()),
+                    title: Some("Slate".into()),
                     ..Default::default()
                 }),
                 ..Default::default()
@@ -56,11 +56,11 @@ fn main() {
             |window, cx| {
                 let input = cx.new(|cx| InputState::new(window, cx).placeholder("Type here..."));
                 input.update(cx, |input, cx| input.focus(window, cx));
-                let view = cx.new(|_| Papyrus { input });
+                let view = cx.new(|_| Slate { input });
                 cx.new(|cx| Root::new(view, window, cx))
             },
         )
-        .expect("failed to open Papyrus window");
+        .expect("failed to open Slate window");
         cx.activate(true);
     });
 }

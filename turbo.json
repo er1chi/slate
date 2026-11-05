@@ -8,7 +8,7 @@
     "build": {
       "dependsOn": ["^build"]
     },
-    "papyrus-marketing#build": {
+    "slate-marketing#build": {
       "dependsOn": ["^build"],
       "outputs": ["dist/**"]
     },
@@ -23,10 +23,10 @@
     "test": {},
     "lint": {},
     "format": {},
-    "papyrus-cargo#lint": {
+    "slate-cargo#lint": {
       "command": ["cargo", "clippy", "--workspace", "--all-targets", "--locked", "--", "-D", "warnings"]
     },
-    "papyrus-cargo#format": {
+    "slate-cargo#format": {
       "command": ["cargo", "fmt", "--all", "--check"]
     }
   }

@@ -14,16 +14,16 @@ members = [
 version = "0.1.0"
 edition = "2024"
 license = "Apache-2.0"
-repository = "https://github.com/andromeda-u/papyrus"
+repository = "https://github.com/andromeda-u/slate"
 
 [workspace.metadata]
-name = "papyrus-cargo"
+name = "slate-cargo"
 
 [workspace.dependencies]
-papyrus-protocol = { path = "crates/protocol" }
-papyrus-host = { path = "crates/host" }
-papyrus-runtime = { path = "crates/runtime" }
-papyrus-plugin-host = { path = "crates/plugin-host" }
+slate-protocol = { path = "crates/protocol" }
+slate-host = { path = "crates/host" }
+slate-runtime = { path = "crates/runtime" }
+slate-plugin-host = { path = "crates/plugin-host" }
 gpui = "0.2.2"
 
 [profile.release]

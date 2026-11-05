@@ -1,5 +1,5 @@
 [package]
-name = "papyrus-protocol"
+name = "slate-protocol"
 version.workspace = true
 edition.workspace = true
 license.workspace = true

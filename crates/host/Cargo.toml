@@ -1,5 +1,5 @@
 [package]
-name = "papyrus-host"
+name = "slate-host"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
