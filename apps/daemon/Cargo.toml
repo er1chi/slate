@@ -7,3 +7,7 @@ repository.workspace = true
 description = "Daemon process entrypoint: owns the Host interface on a machine."
 
 [dependencies]
+axum = "0.8.9"
+serde_json = "1.0.154"
+slate-protocol.workspace = true
+tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros", "net", "signal"] }

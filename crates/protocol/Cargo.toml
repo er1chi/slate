@@ -7,3 +7,4 @@ repository.workspace = true
 description = "Wire types shared by every Client and Daemon."
 
 [dependencies]
+serde = { version = "1.0.229", features = ["derive"] }

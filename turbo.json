@@ -4,10 +4,9 @@
     "experimentalCargoWorkspaces": true,
     "experimentalTaskCommand": true
   },
+  "globalPassThroughEnv": ["CARGO_BUILD_JOBS"],
   "tasks": {
-    "build": {
-      "dependsOn": ["^build"]
-    },
+    "build": {},
     "slate-marketing#build": {
       "dependsOn": ["^build"],
       "outputs": ["dist/**"]

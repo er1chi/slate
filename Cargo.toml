@@ -26,6 +26,9 @@ slate-runtime = { path = "crates/runtime" }
 slate-plugin-host = { path = "crates/plugin-host" }
 gpui = "0.2.2"
 
+[profile.dev]
+debug = "limited"
+
 [profile.release]
 lto = "thin"
 strip = "debuginfo"

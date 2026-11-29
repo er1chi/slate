@@ -1,2 +1,5 @@
+[build]
+jobs = 4
+
 [alias]
 lint = "clippy --workspace --all-targets -- -D warnings"
